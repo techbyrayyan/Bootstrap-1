@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <script src="https://kit.fontawesome.com/ea49b7d84d.js" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+  <!-- ========================================navbar=============================================== -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container-fluid">
+      <!-- Logo (Left Side) -->
+      <a class="navbar-brand" href="#">
+        <img src="img/logo.png" width="100" height="70" alt="Logo">
+      </a>
+
+      <!-- Navbar Toggler for Mobile -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navbar Links (Centered) -->
+      <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Link</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+              Dropdown
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Action</a></li>
+              <li><a class="dropdown-item" href="#">Another action</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled">Disabled</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Search Bar (Right Side) -->
+      <form class="d-flex ms-auto">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </nav>
+
+
+  <!-- ===================================end navbar========================================== -->
+
+
+
+  <!-- =============================================start header================================ -->
+  <div id="carouselExampleDark" class="carousel carousel-dark slide" data-bs-ride="carousel">
+    <!-- Carousel Indicators -->
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active"
+        aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+
+    <!-- Carousel Inner -->
+    <div class="carousel-inner">
+      <div class="carousel-item active" data-bs-interval="10000">
+        <img src="img/pexels-paul-jousseau-406314056-14918477.jpg" width="100%" height="550px" alt="Slide 1">
+        <div class="carousel-caption d-none d-md-block bg-light p-3 rounded">
+          <h1>Slide # 1</h1>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Laboriosam, nemo.</p>
+        </div>
+      </div>
+      <div class="carousel-item" data-bs-interval="2000">
+        <img src="img/pexels-marios-potsis-623563267-17406765.jpg" width="100%" height="550px" alt="Slide 2">
+        <div class="carousel-caption d-none d-md-block bg-light p-3 rounded">
+          <h1>Slide # 2</h1>
+          <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Et, aspernatur.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="img/pexels-clement-proust-363898785-15006072.jpg" width="100%" height="550px" alt="Slide 3">
+        <div class="carousel-caption d-none d-md-block bg-light p-3 rounded">
+          <h1>Slide # 3</h1>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, est!</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Previous & Next Buttons -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <!-- Bootstrap Script -->
+  <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script> -->
+
+  <!-- ==========================================end header===================================== -->
+
+  <!-- =========================================start about====================================== -->
+  <h2 class="text-center mb-4" style="color:green; margin-top: 50px;">about</h2>
+  <div class="rayyan4">
+    <div class="container mt-5 bg-success">
+
+      <div class="row text-center">
+        <div class="container py-5">
+          <div class="row text-center justify-content-center">
+            <div class="col-md-4 feature-box ">
+              <i class="fas fa-recycle fs-1" style="color:white;"></i>
+              <div class="rayyan5" style="color: aliceblue;">
+                <h4>Recycling</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
+                <div class="rayyan6 bg-light" style="border-radius: 6px;">
+                  <button class="btn btn-custom">READ MORE</button>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="col-md-4 feature-box">
+              <i class="fas fa-hand-holding-water fs-1" style="color:white;"></i>
+              <div class="rayyan7" style="color: aliceblue;">
+              <h4>Save Water</h4>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
+            </div>
+            <div class="rayyan8 bg-light" style="border-radius: 6px;">
+              <button class="btn btn-custom">READ MORE</button>
+            </div>
+            </div>
+            <div class="col-md-4 feature-box">
+              <i class="fas fa-tree fs-1" style="color:white;"></i>
+              <div class="rayyan8" style="color: aliceblue;">
+              <h4>Save Forests</h4>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
+            </div>
+            <div class="rayyan9 bg-light" style="border-radius: 6px;">
+              <button class="btn btn-custom">READ MORE</button>
+            </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ==================================================end about============================================= -->
+
+
+    <!-- =======================================start portfolio======================================= -->
+
+    <section class="container py-5">
+      <h2 class="text-center mb-4" style="color: green;">Portfolio</h2>
+      <div class="row">
+        <div class="col-md-4">
+          <div class="card bg-success">
+            <img src="img/nature 3 (1).jpg" class="card-img-top" alt="Project 1">
+            <div class="card-body">
+              <div class="rayyan9">
+              <h5 class="card-title">Project 1</h5>
+              <p class="card-text">Description of project 1.</p>
+            </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <img src="img/nature 3 (2).jpg" class="card-img-top" alt="Project 2">
+            <div class="card-body">
+              <h5 class="card-title">Project 2</h5>
+              <p class="card-text">Descript
+                ion of project 2.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card bg-success">
+            <img src="img/nature 3 (3).jpg" class="card-img-top" alt="Project 3">
+            <div class="card-body">
+              <div class="rayyan10">
+              <h5 class="card-title">Project 3</h5>
+              <p class="card-text">Description of project 3.</p>
+            </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================poortfolio end========================================= -->
+
+    <div class="container text-center mt-5">
+      <h2 class="blog-title" style="color: green;">Organic Blog</h2>
+      <p class="text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    </div>
+
+    <div class="container mt-4">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card">
+            <img src="img/nature 6 (1).jpg" alt="Potato">
+            <div class="card-body">
+              <h5 class="card-title">Keep the Green Out of the Potato</h5>
+              <p class="card-text"><small>December 31, 2019 By <span class="text-warning">Nine Nine</span></small></p>
+              <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos officiis qui delectus
+                libero quo illum nam totam vitae dolorum cupiditate..</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <img src="img/nature 6 (3).jpg" alt="Beans">
+            <div class="card-body bg-success">
+              <div class="rayyan11">
+              <h5 class="card-title">Healthiest Beans and Legumes</h5>
+              <p class="card-text"><small>February 8, 2020 By <span class="text-warning">Nine Nine</span></small></p>
+              <p class="card-text">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Magni, harum dolorum eum
+                tempora vitae at perspiciatis? Eaque consequuntur nihil ut..</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <img src="img/nature 6 (2).jpg" alt="Salad">
+            <div class="card-body">
+              <h5 class="card-title">Simple and Delicious Keto Salads</h5>
+              <p class="card-text"><small>February 8, 2020 By <span class="text-warning">Nine Nine</span></small></p>
+              <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio id, dolor
+                inventore earum repellat repudiandae quae ab ratione deserunt voluptas?.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================================link============================================== -->
+
+    <section class="numbers-section" style="margin-top: 50px;">
+      <div class="container">
+        <div class="rayyan" style="color:#364A15; text-align: center;">
+
+          <h2>Numbers</h2>
+        </div>
+        <p class="text-secondary fs-3 mt-6"
+         style="text-align: center;">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <div class="row text-center">
+          <div class="col-md-4">
+            <div class="rayyan1" style="color: #876A1D;">
+              <p class="stat-number fs-1">276</p>
+            </div>
+            <p class="stat-label fs-4">Skilled<br>Professionals</p>
+          </div>
+          <div class="col-md-4">
+            <div class="rayyan2" style="color: #876A1D;">
+              <p class="stat-number fs-1">37428</p>
+            </div>
+            <p class="stat-label fs-4">Happy<br>Customers</p>
+          </div>
+          <div class="col-md-4">
+            <div class="rayyan3" style="color: #876A1D;">
+              <p class="stat-number fs-1">45861</p>
+            </div>
+            <p class="stat-label fs-4">Orders<br>Delivered</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================footer====================================== -->
+    <footer class="bg-dark text-white pt-4">
+      <div class="container">
+          <div class="row">
+              <div class="col-md-4 text-center mb-3">
+                  <img src="img/logo.png" alt="Logo" class="img-fluid" style="max-width: 150px;">
+              </div>
+              <div class="col-md-4 text-center mb-3">
+                  <h5>Quick Links</h5>
+                  <ul class="list-unstyled">
+                      <li><a href="#" class="text-white text-decoration-none">Home</a></li>
+                      <li><a href="#" class="text-white text-decoration-none">About</a></li>
+                      <li><a href="#" class="text-white text-decoration-none">Services</a></li>
+                      <li><a href="#" class="text-white text-decoration-none">Contact</a></li>
+                  </ul>
+              </div>
+              <div class="col-md-4 text-center mb-3">
+                  <h5>Contact Us</h5>
+                  <p>Email: info@example.com</p>
+                  <p>Phone: +123 456 7890</p>
+              </div>
+          </div>
+          <div class="text-center py-3 border-top border-light">
+              <p class="mb-0">&copy; 2025 Your Company. All Rights Reserved.</p>
+          </div>
+      </div>
+  </footer>
+  
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"
+      integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy"
+      crossorigin="anonymous"></script>
+</body>
+
+</html>
